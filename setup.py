@@ -45,7 +45,7 @@ setup(
         "languagecodes >= 1.1.0, < 2.0.0",
         "prefixdate >= 0.4.0, < 1.0.0",
         "fingerprints >= 1.0.1, < 2.0.0",
-        "phonenumbers >= 8.12.22, < 9.0.0",
+        "phonenumbers >= 8.12.22, < 10.0.0",
         "python-stdnum >= 1.16, < 2.0.0",
         "pantomime >= 0.5.1, < 1.0.0",
         "pytz >= 2021.1",
